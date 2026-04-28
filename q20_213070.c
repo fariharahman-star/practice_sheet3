@@ -1,0 +1,10 @@
+#include <cs50.h>
+#include <stdio.h>
+
+int main(void)
+{
+    for (int i = 1; i <= 10; i++)
+    {
+        printf("5 multiple by %d = %d\n", i, 5 * i);
+    }
+}
